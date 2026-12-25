@@ -50,7 +50,7 @@ describe("catalogue data", () => {
 
   it("puts the studio's Steam and itch.io pages under gand.games", () => {
     const hrefs = entries.filter((e) => e.category === "gand-games").map((e) => e.href);
-    expect(hrefs).toContain("https://store.steampowered.com/search/?developer=gand-tr");
+    expect(hrefs).toContain("https://store.steampowered.com/developer/gandgames");
     expect(hrefs).toContain("https://coze.itch.io");
   });
 

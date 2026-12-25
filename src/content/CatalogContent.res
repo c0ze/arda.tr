@@ -186,7 +186,7 @@ let entries: array<entry> = [
     name: "Steam",
     description: "The studio's games on Steam.",
     status: "LIVE",
-    href: "https://store.steampowered.com/search/?developer=gand-tr",
+    href: "https://store.steampowered.com/developer/gandgames",
   },
   {
     ...blank,

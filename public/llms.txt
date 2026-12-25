@@ -19,7 +19,7 @@
 
 - [Gand](https://gand.tr/): Independent software studio
 - [Gand Games](https://gand.games/): Games label of Gand
-- [Gand Games on Steam](https://store.steampowered.com/search/?developer=gand-tr): The studio's games on Steam
+- [Gand Games on Steam](https://store.steampowered.com/developer/gandgames): The studio's games on Steam
 - [Gand Games on itch.io](https://coze.itch.io/): The studio's games on itch.io
 - [G Copy](https://g-copy.gand.games/): Floppy-disk copying business game after X-Copy, playable in the browser
 - [King](https://king.arda.tr/): Turkish trick-taking card game, 20 hands of penalties and trumps against three computer players, in the browser
