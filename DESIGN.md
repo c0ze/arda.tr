@@ -60,7 +60,7 @@ appears in `src/`.
 
 ## Type
 
-Google Fonts, loaded in `index.html`: Grenze Gotisch 700/800/900, Spectral
+Served from our own host (`assets.gand.tr`, sheet `arda-tr`), linked in `index.html`: Grenze Gotisch 700/800/900, Spectral
 400/400i/600, JetBrains Mono 400/700. The scale is set in
 `themes/arda/arda.theme.ts`. Blackletter names things: the name (`.ix-display`),
 the category names (`.ix-name`), and the two section headings. Everything else is
